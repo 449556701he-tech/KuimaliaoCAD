@@ -12,18 +12,17 @@ LCQ 代表 Loss（亏损）、Cost（成本）、Quantity（工程量）。
 >
 > 想投喂支持 UP 主的朋友，欢迎通过 QQ 联系我（**449556701**）。
 
-## 当前版本 1.2.3
+## 当前版本 1.3.0
 
-- [Windows x64 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.2.3/CAD-1.2.3-Windows-x64-Setup.exe)。默认使用 Direct3D 11，可用 `--gpu d3d12` 指定 Direct3D 12。
-- [macOS Apple Silicon 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.2.3/LCQCAD-1.2.3-macOS-arm64.zip)。解压后把「LCQCAD.app」拖进「应用程序」再启动，渲染使用 Metal。
-- [1.2.3 发布说明与 SHA-256 校验文件](https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v1.2.3) · [新手指南](docs/release-notes/v1.0.0-guide.md)
+- [Windows x64 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.3.0/LCQCAD-1.3.0-Windows-x64-Setup.exe)。默认使用 Direct3D 11，可用 `--gpu d3d12` 指定 Direct3D 12。
+- [macOS Apple Silicon 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.3.0/LCQCAD-1.3.0-macOS-arm64.zip)。解压后把「LCQCAD.app」拖进「应用程序」再启动，渲染使用 Metal。
+- [1.3.0 发布说明与 SHA-256 校验文件](https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v1.3.0) · [详细更新说明](docs/release-notes/v1.3.0.md) · [新手指南](docs/release-notes/v1.0.0-guide.md)
 
-### 1.2.3 更新亮点
+### 1.3.0 更新亮点
 
-- 可批量把 DWG／DXF 转成普通 AutoCAD 2018 DXF，供 Blender、AI 工作流等读取；原图不改写，转换报告会列出跳过或失败的对象。
-- 增补部分天正建筑、结构和设备图元的显示与转换，包括已验证的房间边界、楼梯、带形窗、幕墙及消防设备实例。
-- 大图转换在后台运行，显示当前图纸和读取进度；可以在当前图纸处理完后停止后续转换。
-- 修复反向 XCLIP 块裁剪记录未被正确还原的问题，解决 1# 楼梁施工图中二层平面局部图元缺失。
+- **离电与大图缩放性能大幅提速**：macOS 改用按需 `CADisplayLink` 帧驱动（空闲 CPU 占用 0%）、按帧合并高频缩放/平移事件并引入 Metal 瞬态缓冲池，彻底消除电池低功耗模式下的卡顿；核心渲染管线将屏幕像素线宽、曲线/粗多段线长虚线与嵌套未解析外部参照标签全部纳入延迟动态流，实测含数万图元与多层 `XCLIP` 的巨型嵌套块施工图缩放从 `581 ms` 降至 `8.6 ms`（提速 67 倍），10 视口布局页缩放从 `319 ms` 降至 `8.6 ms`，Windows 与 macOS 均受益。
+- **全图文字查找与画布命中红旗**：文字查找默认覆盖模型/布局、图块属性（轴号、图签等）与独立标注；命中位置在画布上以随缩放自适应的红旗标示，双击结果可跨布局居中高亮定位。
+- **双模式右键菜单与天正兼容增强**：按算量模式／原图编辑模式和当前选中状态提供分级右键快捷菜单；扩展天正 `TCH_WALL`（含版本 5 与 T20 墙体基头布局）解析兼容，修复部分消防与建筑施工图墙体显示缺失。
 
 ### 这一版能做什么
 
@@ -94,5 +93,6 @@ LCQ 代表 Loss（亏损）、Cost（成本）、Quantity（工程量）。
 | 1.1.0 | 图纸打印、纸面预览及定比例矢量 PDF。 |
 | 1.2.0 | 独立算量改进、标注夹点编辑、点位计数和矢量 PDF 压缩。 |
 | 1.2.3 | 批量建模 DXF、更多天正图元恢复，以及梁图反向 XCLIP 显示修复。 |
+| 1.3.0 | 离电低功耗渲染重构与巨型嵌套图块/多视口缩放极致提速、全图文字查找红旗标示、双模式右键菜单与天正墙体兼容增强。 |
 
 后续继续验证不同工程图的天正显示和布局测量，实测低配 Windows 集显，并逐步完善统计和算量接口。
