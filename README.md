@@ -16,7 +16,7 @@ LCQ 代表 Loss（亏损）、Cost（成本）、Quantity（工程量）。
 
 - [Windows x64 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.3.0/LCQCAD-1.3.0-Windows-x64-Setup.exe)。默认使用 Direct3D 11，可用 `--gpu d3d12` 指定 Direct3D 12。
 - [macOS Apple Silicon 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.3.0/LCQCAD-1.3.0-macOS-arm64.zip)。解压后把「LCQCAD.app」拖进「应用程序」再启动，渲染使用 Metal。
-- [1.3.0 发布说明与 SHA-256 校验文件](https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v1.3.0) · [详细更新说明](docs/release-notes/v1.3.0.md) · [新手指南](docs/release-notes/v1.0.0-guide.md)
+- [1.3.0 发布说明与 SHA-256 校验文件](https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v1.3.0) · [详细更新说明](docs/release-notes/v1.3.0.md) · [完整使用说明（1.3.0）](docs/release-notes/v1.3.0-guide.md)
 
 ### 1.3.0 更新亮点
 
@@ -29,7 +29,7 @@ LCQ 代表 Loss（亏损）、Cost（成本）、Quantity（工程量）。
 | 工作 | 功能 |
 | --- | --- |
 | 看图与查找 | 浏览 DWG／DXF 的模型、布局和图层，搜索原图文字、已解析图块内文字与独立批注并定位。可显示一部分天正专有图元，覆盖范围取决于原图数据。 |
-| 测量算量 | 对齐、水平及垂直线性、坐标、弧长、点到直线、连续测量、分段长度、按图层批量计长。支持矩形面积、含弧线面积、填充面积、侧面积、面积偏移，以及圆、半径和角度。 |
+| 测量算量 | 对齐、水平及垂直线性、坐标、弧长、点到直线、连续测量、分段长度、按图层批量计长、**点位计数（编号打点／同名图块框选）**。支持矩形面积、含弧线面积、填充面积、侧面积、面积偏移，以及圆、半径和角度。 |
 | 比例与单位 | 布局视口比例、两点校准，长度支持 m／mm，面积默认 ㎡、三位小数，可切换 mm²。 |
 | 批注与统计 | 引线、文字、云线、直线、矩形、椭圆和任意线。本机自动保存，支持导出 `.mcnotes` 交接，可按名称或颜色分组，分类显隐，统计导出 CSV，图面可导出 SVG。 |
 | 打印与 PDF | A4 至 A0、横竖方向、视觉预览，支持适合纸张、固定比例、矢量 PDF 和系统打印。 |
@@ -38,6 +38,8 @@ LCQ 代表 Loss（亏损）、Cost（成本）、Quantity（工程量）。
 | 基础 CAD 编辑 | 切换到「编辑原图」后可用常见二维绘图和编辑功能，例如多段线、移动、复制和图层操作。 |
 
 ## 使用说明
+
+> 完整 15 章图文操作手册（含 17 项测量工具详解、点位计数、夹点编辑、快捷键与算量命令别名速查表及 FAQ）见：**[亏麻了CAD 1.3.0 完整使用说明](docs/release-notes/v1.3.0-guide.md)**。
 
 ### 1. 打开图纸并核对比例
 
