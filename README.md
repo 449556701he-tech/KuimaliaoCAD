@@ -12,17 +12,17 @@ LCQ 代表 Loss（亏损）、Cost（成本）、Quantity（工程量）。
 >
 > 想投喂支持 UP 主的朋友，欢迎通过 QQ 联系我（**449556701**）。
 
-## 当前版本 1.3.0
+## 当前版本 1.4.0
 
-- [Windows x64 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.3.0/LCQCAD-1.3.0-Windows-x64-Setup.exe)。默认使用 Direct3D 11，可用 `--gpu d3d12` 指定 Direct3D 12。
-- [macOS Apple Silicon 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.3.0/LCQCAD-1.3.0-macOS-arm64.zip)。解压后把「LCQCAD.app」拖进「应用程序」再启动，渲染使用 Metal。
-- [1.3.0 发布说明与 SHA-256 校验文件](https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v1.3.0) · [详细更新说明](docs/release-notes/v1.3.0.md) · [完整使用说明（1.3.0）](docs/release-notes/v1.3.0-guide.md)
+- [Windows x64 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.4.0/LCQCAD-1.4.0-Windows-x64-Setup.exe)。默认使用 Direct3D 11，可用 `--gpu d3d12` 指定 Direct3D 12（或 `--gpu warp` 软件回退）。
+- [macOS Apple Silicon 安装包](https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v1.4.0/LCQCAD-1.4.0-macOS-arm64.zip)。解压后把「LCQCAD.app」拖进「应用程序」再启动，渲染使用 Metal。
+- [1.4.0 发布说明与 SHA-256 校验文件](https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v1.4.0) · [详细更新说明](docs/release-notes/v1.4.0.md) · [完整使用说明（1.3.0）](docs/release-notes/v1.3.0-guide.md)
 
-### 1.3.0 更新亮点
+### 1.4.0 更新亮点
 
-- **离电与大图缩放性能大幅提速**：macOS 改用按需 `CADisplayLink` 帧驱动（空闲 CPU 占用 0%）、按帧合并高频缩放/平移事件并引入 Metal 瞬态缓冲池，彻底消除电池低功耗模式下的卡顿；核心渲染管线将屏幕像素线宽、曲线/粗多段线长虚线与嵌套未解析外部参照标签全部纳入延迟动态流，实测含数万图元与多层 `XCLIP` 的巨型嵌套块施工图缩放从 `581 ms` 降至 `8.6 ms`（提速 67 倍），10 视口布局页缩放从 `319 ms` 降至 `8.6 ms`，Windows 与 macOS 均受益。
-- **全图文字查找与画布命中红旗**：文字查找默认覆盖模型/布局、图块属性（轴号、图签等）与独立标注；命中位置在画布上以随缩放自适应的红旗标示，双击结果可跨布局居中高亮定位。
-- **双模式右键菜单与天正兼容增强**：按算量模式／原图编辑模式和当前选中状态提供分级右键快捷菜单；扩展天正 `TCH_WALL`（含版本 5 与 T20 墙体基头布局）解析兼容，修复部分消防与建筑施工图墙体显示缺失。
+- **画质清晰度、对比度与色彩亮度大升级**：深色模式画布升级为纯黑 `#000000` 高对比底色，macOS（Metal）与 Windows（Direct3D 11 / 12）同步启用 **4× MSAA 硬件抗锯齿 + sRGB 线性光空间渲染 + 高分屏屏幕空间微细线与自适应 SHX 汉字笔画**，视口物理像素 1:1 对齐；彻底告别灰底泛雾、斜线锯齿与暗纹发闷，2560×1600 4× MSAA 下复杂立面图仍稳定超过 `115 FPS`。
+- **原生多窗口工作流、内存控压与切页提速 14 倍**：双平台支持拖动图纸标签自动拆分为独立浮动窗口、多屏并排对照与拖回合并；GPU 多版本 LRU 缓存上限控压与空闲内存自动回收；32 视口复杂图纸首次切换布局从 `734.8 ms` 降至 `51.0 ms`（提速 14 倍）；彻底根治非线性渐变总图内存暴涨（`01、总平面图.dwg` 从 `9.16 GB` 降至 `43.8 MB`，降幅 99.5%）与极窄 `MTEXT` 死循环。
+- **350 张真实施工图体检修复 + 7 项显示架构能力补齐**：清零旋转 UCS 下 `XCLIP` 底图裁空（`51 → 0`）、`ACAD_TABLE` 物料／工程量表丢失（`18 → 0`）、7,451 线族拼花砖主砖缝被碎花饿死（`0 → 203` 主缝）及关闭图层视口底图消失等顽疾；新增**非矩形裁剪视口**、**`HATCH` 孤岛样式（`Outer`/`Ignore`）与双交叉**、**`MULTILEADER` 块标号与旋转文字**、**`MTEXT` 背景遮罩与多栏排版**、**`IMAGECLIP` 多边形裁剪**、**非均匀缩放块文字校正**以及 **`SHAPE` 形字体渲染闭环**。
 
 ### 这一版能做什么
 
@@ -96,5 +96,6 @@ LCQ 代表 Loss（亏损）、Cost（成本）、Quantity（工程量）。
 | 1.2.0 | 独立算量改进、标注夹点编辑、点位计数和矢量 PDF 压缩。 |
 | 1.2.3 | 批量建模 DXF、更多天正图元恢复，以及梁图反向 XCLIP 显示修复。 |
 | 1.3.0 | 离电低功耗渲染重构与巨型嵌套图块/多视口缩放极致提速、全图文字查找红旗标示、双模式右键菜单与天正墙体兼容增强。 |
+| 1.4.0 | 纯黑 `#000000` + 4× MSAA + sRGB 高清画质大升级、原生多窗口拖拽拆分合并、32 视口切布局提速 14 倍、渐变总图内存降幅 99.5%、350 张真图显示修复与 7 项 CAD 显示架构能力补齐。 |
 
 后续继续验证不同工程图的天正显示和布局测量，实测低配 Windows 集显，并逐步完善统计和算量接口。
