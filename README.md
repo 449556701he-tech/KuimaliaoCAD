@@ -20,6 +20,7 @@
 
 <p>
   <a href="#download"><strong>立即下载</strong></a> ·
+  <a href="#promo-video">30 秒宣传片</a> ·
   <a href="#why-lcqcad">痛点对比</a> ·
   <a href="#whats-new">2.0.0 亮点</a> ·
   <a href="#ai-bim-interface">AI MCP &amp; BIM 接口</a> ·
@@ -30,11 +31,46 @@
 
 <br />
 
-<img src="docs/images/hero-main.png" width="100%" alt="亏麻了CAD 纯黑 4× MSAA 高对比看图与独立只读算量界面" />
+<img src="docs/images/hero-main.png" width="100%" alt="亏麻了CAD v2.0.0 纯黑 4× MSAA 高对比看图与独立只读算量界面" />
 
-<sub>▲ 亏麻了CAD 实机界面（脱敏示范图）：纯黑 <code>#000000</code> + 4× MSAA + sRGB 高对比画质、默认「算量模式（原图只读）」，同屏完成看图、含弧线面积/长度/侧面积/点位计数与审图批注</sub>
+<sub>▲ 亏麻了CAD <strong>v2.0.0</strong> 实机界面（脱敏示范图，2560×1600 2× Retina）：全新「算量 | 绘图」双工作区无缝贴边顶栏、纯黑 <code>#000000</code> + 4× MSAA + sRGB 高对比画质，默认原图只读，同屏完成含弧线面积/长度/侧面积/点位计数与审图批注</sub>
 
 </div>
+
+---
+
+<a id="promo-video"></a>
+
+## 30 秒官方宣传动画（v2.0.0）
+
+<table>
+  <tr>
+    <td width="280" align="center" valign="middle">
+      <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.0.0/LCQCAD-2.0-Promo-30s-720p.mp4" title="点击观看 / 下载 720p 60fps 有声高清完整版 MP4">
+        <img src="docs/images/promo-preview.gif" width="260" alt="LCQCAD v2.0.0 30秒官方宣传动画预览" />
+      </a>
+      <br />
+      <sub>2× 速动态预览 · 点击画面获取有声完整版</sub>
+    </td>
+    <td valign="middle">
+      <h3>30 秒速览亏麻了CAD 2.0 全面进化</h3>
+      <ul>
+        <li><strong>告别三大痛点</strong>：体量动辄数 GB 卡成 PPT、天正缺墙空代理框、量面积弹窗开会员。</li>
+        <li><strong>渲染提速最高 17.5×</strong>：纯黑 4× MSAA + sRGB 满帧丝滑，480 万线段节点大图拖动仅 ~7.9 ms。</li>
+        <li><strong>17 项专业算量 · 绝对只读</strong>：独立 <code>.mcnotes</code> 保存，绝不误改原图轴网，一键导出 CSV 汇总表。</li>
+        <li><strong>四色叠图秒查变更</strong>：两点自动对齐轴网，新增/删除/修改前后一目了然。</li>
+        <li><strong>免转 T3 直读天正 &amp; 矢量出图</strong>：多比例异形裁剪视口还原，A4–A0 无损打印。</li>
+        <li><strong>AI MCP + BIM 语义直读</strong>：16 项本机 MCP 接口 + 零落盘无头 CLI，双端全量打通。</li>
+      </ul>
+      <p>
+        <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.0.0/LCQCAD-2.0-Promo-30s-720p.mp4">
+          <img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%20%2F%20%E4%B8%8B%E8%BD%BD-30s%20%E6%9C%89%E5%A3%B0%E9%AB%98%E6%B8%85%E5%AE%A3%E4%BC%A0%E7%89%87%20(720p%2060fps%20MP4)-0969DA?style=for-the-badge" alt="观看/下载 30s 有声高清宣传片 MP4" />
+        </a>
+      </p>
+      <sub>规格：<code>720×1280</code>（9:16 竖屏，适合手机/微信直接转发）· H.264 60fps · AAC 立体声 · 约 13.1 MB</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -83,6 +119,7 @@ v2.0.0 是面向**极致流畅度、双平台原生美学、标准化升级体�
 - **全新「算量 | 绘图」双工作区顶栏**：一键切换「算量模式（原图只读保护 + 极简大图标分组工具栏）」与「绘图模式（经典多选项卡 Ribbon）」，等高对齐切换零跳动。
 - **macOS 多窗口与跨屏拖动彻底修复**：主窗口与拆出独立文档窗口统一延迟触发原生系统拖动，消除标签拖曳/浮窗 1 帧抽搐、失焦粘鼠标以及跨 2× Retina / 1× 外接屏逻辑坐标漂移。
 - **macOS 新增标准 `.pkg` 一键原地覆盖安装包**：禁用重定位，固定覆盖安装至 `/Applications/LCQCAD.app`，安装前自动礼貌退出旧版、安装后自动清理桌面/下载/个人应用目录中的历史分身并刷新图标，告别更新后手动删重复 App。
+- **复杂线型渲染精度修复**：修复 `LED_LINE` / `GAS_LINE` 等带文字/形符号复杂线型在圆弧与曲线离散短弦上的扇形多重重影及短线终点外悬空文字；完整导入/保持多段线 `PLINEGEN`（组码 70 位 128）逐段独立铺设语义、短于完整周期的 A 型退化规则以及 `Upright`（组码 74 位 8）反向防倒字。
 
 👉 查看完整技术细节与改动说明：**[v2.0.0 完整更新说明](docs/release-notes/v2.0.0.md)**
 
