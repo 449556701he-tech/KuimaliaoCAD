@@ -96,7 +96,7 @@ v2.0.0 是面向**极致流畅度、双平台原生美学、标准化升级体�
   <tr>
     <td width="50%" valign="top">
       <h3>Windows x64 安装包</h3>
-      <p>适用：Windows 10 / 11（64 位）· 体积约 <strong>12.1 MB</strong></p>
+      <p>适用：Windows 10 / 11（64 位）· 体积约 <strong>12.3 MB</strong></p>
       <p>
         <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.0.0/LCQCAD-2.0.0-Windows-x64-Setup.exe">
           <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-LCQCAD--2.0.0--Windows--x64--Setup.exe-0078D6?style=for-the-badge" alt="下载 Windows x64 安装包" />

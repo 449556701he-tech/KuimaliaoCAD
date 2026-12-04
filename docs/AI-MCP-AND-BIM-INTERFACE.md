@@ -24,9 +24,15 @@ LCQCAD 为 AI 与 BIM 下游提供了**在线交互（GUI 桥接）**与**无头
 1. **图形界面一键开启（推荐）**：打开 LCQCAD 后，点击标题栏右上角的 **AI 图标**，勾选 **「启用本机 AI 联机桥接（下次启动自动保持，免命令行 --mcp）」**，图标亮起绿点即表示队列已在线就绪。
 2. **命令行参数开启**：
    ```bash
+   # macOS
    /Applications/LCQCAD.app/Contents/MacOS/MiniCAD --mcp
+
+   # Windows x64（PowerShell / CMD）
+   "C:\Program Files\亏麻了CAD\MiniCAD.exe" --mcp
    ```
-3. **会话自动发现**：桥接开启后会在本机应用数据目录的 `automation/` 下写入当前存活会话元数据（Session ID 与请求/响应队列路径），外部 MCP Server 可自动发现活跃实例。
+3. **会话自动发现**：桥接开启后会在本机应用数据目录的 `automation/<session_id>/` 下写入当前存活会话元数据 `session.json` 与请求/响应/截图队列目录（可通过环境变量 `MINICAD_AUTOMATION_DIR` 覆盖）：
+   - macOS：`~/Library/Application Support/MiniCAD/automation/<session_id>/`
+   - Windows：`%LOCALAPPDATA%\MiniCAD\automation\<session_id>\`
 
 ### 2.2 MCP 客户端标准配置模板
 
@@ -92,9 +98,15 @@ LCQCAD 为 AI 与 BIM 下游提供了**在线交互（GUI 桥接）**与**无头
 ### 3.1 纯内存直读 DWG / DXF（零落盘临时文件）
 
 ```bash
+# macOS
 /Applications/LCQCAD.app/Contents/MacOS/MiniCAD \
   --dump-dwg --out-json - \
   "/path/to/drawing.dwg"
+
+# Windows x64（PowerShell）
+& "C:\Program Files\亏麻了CAD\MiniCAD.exe" `
+  --dump-dwg --out-json - `
+  "D:\drawings\plan_1F.dwg"
 ```
 
 - `--out-json -` 直接输出到 `stdout`，全程不落地任何中间 `.dxf` 或临时文件；
@@ -177,10 +189,10 @@ LCQCAD 为 AI 与 BIM 下游提供了**在线交互（GUI 桥接）**与**无头
 
 | 能力 | macOS Apple Silicon (Metal) | Windows x64 (D3D11 / D3D12) |
 | :--- | :---: | :---: |
-| 图形界面「批量转建模 DXF」 | ✅ 支持 | ✅ 支持 |
-| 独立 `.mcnotes` 算量层与原图只读保护 | ✅ 支持 | ✅ 支持 |
-| GUI 联机桥接（`--mcp` / 右上角 AI 开关） | ✅ 完整支持（16 项接口） | 🚧 底层桥接已共享在 `apps/Common`，宿主接线持续完善中 |
-| 无头 CLI（`--dump-dwg` / `--headless-bundle` / `--render-region`） | ✅ 完整支持 | 🚧 规划接入中（核心解析与 `CadBimHints` 已跨平台就绪） |
+| 图形界面「批量转建模 DXF」 | ✅ 完整支持 | ✅ 完整支持 |
+| 独立 `.mcnotes` 算量层与原图只读保护 | ✅ 完整支持 | ✅ 完整支持 |
+| GUI 联机桥接（`--mcp` / 右上角 AI 开关 / `capture_view`） | ✅ 完整支持（16 项接口） | ✅ 完整支持（16 项接口，与 macOS 1:1 协议对齐） |
+| 无头 CLI（`--dump-dwg` / `--headless-bundle` / `--list-regions` / `--render-region`） | ✅ 完整支持 | ✅ 完整支持（零弹窗 UTF-8 管道流直出） |
 
 **工程合规提醒**：
 1. AI / MCP 接口在未经过用户显式比例校准前，统一返回 `coordinate_units: "drawing_units"` 与 `physical_units_status: "PENDING_CONFIRMATION"`，严禁将未确认单位的图面原始数值直接当作结算工程量；
