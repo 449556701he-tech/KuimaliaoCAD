@@ -10,9 +10,9 @@
 </p>
 
 <p>
-  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/Release-v2.0.0-0969DA?style=flat-square" alt="Latest Release v2.0.0" /></a>
-  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.0.0/LCQCAD-2.0.0-Windows-x64-Setup.exe"><img src="https://img.shields.io/badge/Windows%20x64-Direct3D%2011%2F12-0078D6?style=flat-square" alt="Windows x64 Direct3D 11/12" /></a>
-  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.0.0/LCQCAD-2.0.0-macOS-arm64.pkg"><img src="https://img.shields.io/badge/macOS%20Apple%20Silicon-Metal%204%C3%97%20MSAA-24292F?style=flat-square" alt="macOS Apple Silicon Metal" /></a>
+  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/Release-v2.1.0-0969DA?style=flat-square" alt="Latest Release v2.1.0" /></a>
+  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.1.0/LCQCAD-2.1.0-Windows-x64-Setup.exe"><img src="https://img.shields.io/badge/Windows%20x64-Direct3D%2011%2F12-0078D6?style=flat-square" alt="Windows x64 Direct3D 11/12" /></a>
+  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.1.0/LCQCAD-2.1.0-macOS-arm64.pkg"><img src="https://img.shields.io/badge/macOS%20Apple%20Silicon-Metal%204%C3%97%20MSAA-24292F?style=flat-square" alt="macOS Apple Silicon Metal" /></a>
   <a href="docs/AI-MCP-AND-BIM-INTERFACE.md"><img src="https://img.shields.io/badge/AI%20%26%20BIM-MCP%20%E4%B8%8E%E6%97%A0%E5%A4%B4%E7%9B%B4%E8%AF%BB-7C3AED?style=flat-square" alt="AI MCP 与 BIM 预留接口" /></a>
   <a href="https://github.com/CHMOSE023/MiniCAD"><img src="https://img.shields.io/badge/Base-%E5%BC%80%E6%BA%90%20MiniCAD-2DA44E?style=flat-square" alt="基于开源 MiniCAD" /></a>
   <img src="https://img.shields.io/badge/%E6%9C%AC%E5%9C%B0%E7%A6%BB%E7%BA%BF-%E5%85%8D%E8%B4%B9%E6%97%A0%E5%B9%BF%E5%91%8A-EA580C?style=flat-square" alt="免费本地无广告" />
@@ -22,7 +22,7 @@
   <a href="#download"><strong>立即下载</strong></a> ·
   <a href="#promo-video">30 秒宣传片</a> ·
   <a href="#why-lcqcad">痛点对比</a> ·
-  <a href="#whats-new">2.0.0 亮点</a> ·
+  <a href="#whats-new">2.1.0 亮点</a> ·
   <a href="#ai-bim-interface">AI MCP &amp; BIM 接口</a> ·
   <a href="#screenshots">界面预览</a> ·
   <a href="#quick-start">上手指南</a> ·
@@ -31,9 +31,9 @@
 
 <br />
 
-<img src="docs/images/hero-main.png" width="100%" alt="亏麻了CAD v2.0.0 纯黑 4× MSAA 高对比看图与独立只读算量界面" />
+<img src="docs/images/hero-main.png" width="100%" alt="亏麻了CAD 纯黑 4× MSAA 高对比看图与独立只读算量界面" />
 
-<sub>▲ 亏麻了CAD <strong>v2.0.0</strong> 实机界面（脱敏示范图，2560×1600 2× Retina）：全新「算量 | 绘图」双工作区无缝贴边顶栏、纯黑 <code>#000000</code> + 4× MSAA + sRGB 高对比画质，默认原图只读，同屏完成含弧线面积/长度/侧面积/点位计数与审图批注</sub>
+<sub>▲ 亏麻了CAD <strong>v2.0+</strong> 实机界面（脱敏示范图，2560×1600 2× Retina）：全新「算量 | 绘图」双工作区无缝贴边顶栏、纯黑 <code>#000000</code> + 4× MSAA + sRGB 高对比画质，默认原图只读，同屏完成含弧线面积/长度/侧面积/点位计数与审图批注</sub>
 
 </div>
 
@@ -83,11 +83,11 @@
 
 | 工程人高频痛点 | 传统 AutoCAD | 天正（TArch / T20） | 广联达快速看图 | **亏麻了CAD（LCQCAD）** |
 | :--- | :--- | :--- | :--- | :--- |
-| **体积与启动速度** | 动辄数 GB，装半小时、启动卡半天，大总图与复杂填充易吃爆内存 | 叠装在 CAD 之上更臃肿，插件冲突频发 | 轻量但常驻弹窗/推广 | **~12–19 MB 原生 C++ 客户端秒开**，动态显存预算与空闲内存自动回收 |
+| **体积与启动速度** | 动辄数 GB，装半小时、启动卡半天，大总图与复杂填充易吃爆内存 | 叠装在 CAD 之上更臃肿，插件冲突频发 | 轻量但常驻弹窗/推广 | **~12–19 MB 原生 C++ 客户端秒开**，隔离内存堆即时归还 OS、GPU 硬件块实例化 |
 | **费用、广告与平台** | 正版昂贵、盗版有安全/合规风险；macOS 版残缺且吃内存 | 强绑定 Windows 与指定年份 AutoCAD，Mac 基本无缘 | 测量、统计、图纸对比、批注等高频刚需多需开会员；免费版受限且含广告；Mac 生态弱 | **Windows x64 + macOS Apple Silicon 原生双端，免费、无广告、不绑云账号** |
 | **天正图纸兼容** | 没装对应天正插件，墙体、门窗、轴号直接变空代理框 | T3 / T6 / T8 / T20 版本割裂，不转 T3 别人就打不开，导给 BIM/Blender 极折腾 | 看图兼容不错，但不便于把天正转普通 DXF 喂给下游建模工具 | **免转 T3 原生直读常见天正图元**（墙体/门窗/房间/管线等），支持**多图批量转普通建模 DXF** 与 **BIM 语义边车导出** |
 | **算量效率与原图安全** | 靠手动 `AA` / `LI` 抄进 Excel，稍不留神 `Delete` 就把原图轴网删了 | 侧重画图，并非独立造价算量流 | 适合看图测量，但不支持本地原生编辑原图，数据相对封闭 | **默认「算量模式（原图只读）」绝不误改 DWG**：内置 **17 项测量 + 点位计数 + 分类统计 + CSV / SVG / 矢量 PDF + `.mcnotes` 交接**，需要时一键切换「绘图/编辑原图」 |
-| **画质、流畅度与多窗口** | 传统界面配置繁琐，高分屏细线/字形常需折腾 | 依附宿主 CAD 渲染 | 看图锐利，但多屏自由协作受限 | **纯黑 `#000000` + 4× MSAA + sRGB 线性光空间 + 2.0 硬件 HSR 快路径满帧丝滑**，支持**拖拽标签页拆分独立多窗口 / 拖回合并** |
+| **画质、流畅度与多窗口** | 传统界面配置繁琐，高分屏细线/字形常需折腾 | 依附宿主 CAD 渲染 | 看图锐利，但多屏自由协作受限 | **纯黑 `#000000` + 4× MSAA + sRGB + GPU 静态宽线流与 24 级 LOD 满帧丝滑**，支持**拖拽标签页拆分独立多窗口 / 拖回合并** |
 | **AI 协同与离线隐私** | 封闭桌面环境 | 封闭桌面环境 | 强云账户体系 | **100% 本地离线运行，零云端上传**；原生预留 **本机 MCP 文件队列桥接 + 无头 CLI 直读**，方便接入自研 AI 审图与 BIM 管线 |
 
 > [!NOTE]
@@ -97,73 +97,77 @@
 
 <a id="whats-new"></a>
 
-## v2.0.0 硬核升级与实测数据
+## v2.1.0 硬核升级与实测数据
 
-v2.0.0 是面向**极致流畅度、双平台原生美学、标准化升级体验与开放 AI/BIM 接口**的全面重构版本，**Windows x64（Direct3D 11 / 12）与 macOS Apple Silicon（Metal）双平台同步交付**：
+v2.1.0 聚焦大型总平图、景观绿化图与超大管综图「**动辄吃掉 10~20 GB 内存、开图久等、开线宽缩放跌至 1 FPS**」的根源痛点，完成了 **Windows x64（Direct3D 11 / 12）与 macOS Apple Silicon（Metal）双端全链路内存与渲染架构重写**：
 
-### 1. 渲染流畅度跨越式重构（5 张大型真图全面反超 1.3.0）
+### 1. 30 张大型总平 / 景观 / 管综真实图纸实测（内存直降 9.6× ~ 32×，缩放 108 ~ 120 FPS）
 
-针对 1.4.0 开启 4× MSAA 后部分超复杂图纸拖动卡顿的反馈，2.0.0 重写了 Metal 宽线管线、不透明静态流免混合硬件 HSR 快路径、样条弦高自适应离散与动态显存防互踢策略，在**完整保留 4× MSAA + sRGB + 2× Retina 锐利画质**的前提下，实测全面反超无抗锯齿的 1.3.0，相比 1.4.0 提速 **6.5× ~ 17.5×**：
+在开启线宽显示（`thinLines=0`）与 4× MSAA + sRGB 高画质口径下，v2.1.0 实测全面解决大图爆内存与卡顿问题：
 
-| 真实工程图纸（`2560×1600` 2× Retina） | 1.3.0 (`vpAvg`) | 1.4.0 (`vpAvg`) | **2.0.0 (`vpAvg`)** | 相比 1.4.0 提速 |
-| :--- | :---: | :---: | :---: | :---: |
-| 精装二次机电暖通平面（1,782 实体，含 26 个高密样条空调块） | `3.76 ms` | `58.19 ms` | **`3.32 ms`**（稳锁 120 FPS） | **快 17.5×** |
-| 幕墙平立面深化图 A（486 实体） | `3.87 ms` | `24.24 ms` | **`3.71 ms`**（稳锁 120 FPS） | **快 6.5×** |
-| 幕墙平立面深化图 B（905 实体，含 11.7 万填充点） | `5.72 ms` | `76.39 ms` | **`4.68 ms`**（稳锁 120 FPS） | **快 16.3×** |
-| 二期幕墙节点大图（8,437 实体 / 480 万线段 / 870 万三角形 / 28.6 万点） | `52.29 ms` | `542.06 ms`（最差 `2.1 秒`） | **`45.47 ms`**（平移 **~7.9 ms / 120 FPS**） | **快 11.9×**（最差快 **23.5×**） |
-| 一期幕墙节点大图（7,750 实体） | `122.36 ms`（建图 `12.4 秒`） | `295.77 ms`（最差 `1.7 秒`） | **`42.97 ms`**（建图 **`2.48 秒`**） | **快 6.9×**（开图快 **5×**） |
+| 真实工程图纸（开启线宽 `thinLines=0`） | 2.0.0 稳态内存 / 缩放帧率 | **2.1.0 稳态内存 / 缩放帧率** | 内存降幅 / 速度提升 |
+| :--- | :--- | :--- | :--- |
+| **45.5 MB 大型总平图**（4.4 万实体，含 76 实例超级块） | `12.09 ~ 15.31 GB`（峰 `19.0 GB`） / `1.1 FPS` | **`534 ~ 660 MiB`**（峰 `1.07 GB`） / **`8.83 ms`（113 FPS）** | 内存降 **23×**，开图快 **2.6×**，构图快 **22×** |
+| **42.6 MB 地下室管综图**（62 万实体 / 1,787 万宽线顶点） | `12.96 GB`（峰 `22.7 GB`） / 超时卡死或 `1.7 FPS` | **`1,351 ~ 1,385 MiB`** / **`9.29 ms`（108 FPS）** | 内存降 **9.6×**，峰值降 **7.1×**，稳跑 **108 FPS** |
+| **3.5 MB 展示区绿化图**（3 个外参 + 超密 `ZIGZAG` 复杂线型） | `12.75 GB`（峰 `14.7 GB`） / 构图 `5.6 秒` | **`371 ~ 395 MiB`** / **`8.31 ms`（120 FPS）** | 内存降 **32×**，构图快 **13×**，假字形降 **322×** |
+| **4.1 MB 植物施工图变更**（2 个外参 + 复杂线型） | `7.98 GB` / 构图 `3.6 秒` | **`495 MiB`** / **`8.49 ms`（118 FPS）** | 内存降 **16×**，构图快 **5.3×** |
+| **20.6 MB 室外家具总平图** | `2.78 GB` | **`490 MiB`** / **`8.73 ms`（115 FPS）** | 内存降 **5.7×** |
+| **113 MB 超大景观物料表** | `1.27 GB` / 开图 `2.5 秒` | **`354 MiB`** / 开图 **`1.2 秒`** | 内存降 **3.6×**，开图快 **2.1×** |
 
-### 2. 双平台原生视觉美学隔离 · 多窗口重构 · macOS 标准 `.pkg`
+> 全部 30 张总平 / 景观 / 植物 / 管综真实工程图纸在开启线宽下缩放实测均稳定在 **`8.30 ~ 10.66 ms`（94 ~ 120 FPS）**，双端全套单元测试 100% 通过。
 
-- **Windows 与 macOS 彻底解耦圆角美学**：Windows 版回归利落硬朗的专业 CAD 小圆角体系（`2 / 3 / 4 px`）与默认平铺贴边布局，不再套用 macOS 大圆角；macOS 版彻底消除此前「上面两栏出现双层嵌套圆角」与底栏黑缝，顶栏/工具栏/状态栏全宽贴边无缝融合，仅悬浮测量工具栏与浮卡保留柔和比例圆角。
-- **全新「算量 | 绘图」双工作区顶栏**：一键切换「算量模式（原图只读保护 + 极简大图标分组工具栏）」与「绘图模式（经典多选项卡 Ribbon）」，等高对齐切换零跳动。
-- **macOS 多窗口与跨屏拖动彻底修复**：主窗口与拆出独立文档窗口统一延迟触发原生系统拖动，消除标签拖曳/浮窗 1 帧抽搐、失焦粘鼠标以及跨 2× Retina / 1× 外接屏逻辑坐标漂移。
-- **macOS 新增标准 `.pkg` 一键原地覆盖安装包**：禁用重定位，固定覆盖安装至 `/Applications/LCQCAD.app`，安装前自动礼貌退出旧版、安装后自动清理桌面/下载/个人应用目录中的历史分身并刷新图标，告别更新后手动删重复 App。
-- **复杂线型渲染精度修复**：修复 `LED_LINE` / `GAS_LINE` 等带文字/形符号复杂线型在圆弧与曲线离散短弦上的扇形多重重影及短线终点外悬空文字；完整导入/保持多段线 `PLINEGEN`（组码 70 位 128）逐段独立铺设语义、短于完整周期的 A 型退化规则以及 `Upright`（组码 74 位 8）反向防倒字。
+### 2. 六大底层架构重写（Win + Mac 双端同步生效）
 
-👉 查看完整技术细节与改动说明：**[v2.0.0 完整更新说明](docs/release-notes/v2.0.0.md)**
+- **DWG 读取提速 2×~3× + 导入隔离堆即时归还 OS**：`CadDatabase` 独立堆导入完毕整块物理释放（62 万实体管综图导入后内存由 **4.06 GB 降至 339 MiB**），另存同版本改为按需重读，不再常驻数百 MB 原图字节。
+- **重型图块 GPU 硬件实例化 + 24 级 LOD（Metal / D3D12 / D3D11 全支持）**：高频复杂块与无内遮罩嵌套外参共享块网格池 + 每帧视锥剔除实例化绘制，45.5 MB 基准总图静态线顶点由 **1.55 亿降至 207 万**，GPU 显存由 **3.42 GB 降至 96 MB**。
+- **静态 GPU 屏幕像素宽线流（`kSlotSceneWideLine`）**：彻底淘汰旧版“开启线宽时把数百万宽线每帧 CPU 挤出三角形”的瓶颈，按量化线宽分组并按长度降序排布，上传 GPU 后立即释放 CPU 副本，开线宽缩放零重建、稳锁 **100+ FPS**。
+- **根治上游复杂线型假字形爆炸 Bug + 视口按需展开**：修复 `DrawContext::DrawPathImpl` 退化分支误重入导致单张绿化图炸出 **1,980 万假字形 / 12 GB 内存**的缺陷；超密复杂线型远景实线零开销，放大后按 2D 视口裁剪仅展开可见段符号。
+- **`EntityVertexCache` 瘦身至 80 B + 独立 `VertexCacheHeap` 零滞留**：节点体积缩减 4.8×，静态顶点走独立 `mmap/munmap`（macOS）与独立 LFH 堆（Windows），上传 GPU 后立即批量驱逐并整块归还系统内存，杜绝堆碎片幽灵占用。
+- **macOS Metal 显存预算收紧与 TBDR 分片防爆**：多版本槽位 2 帧自动回收，针对 Apple Silicon TBDR 架构将高密细线与宽线分段/分片提交，在不丢一根线、保持 4× MSAA 下将内核态 `Owned physical footprint (unmapped)` 由 **472 MB 降至 136 MB**。
+
+👉 查看完整技术解析与基准明细：**[v2.1.0 完整更新说明](docs/release-notes/v2.1.0.md)**（上一代大版本双端视觉重构与 2.0 特性回顾见 [v2.0.0 完整更新说明](docs/release-notes/v2.0.0.md)）
 
 ---
 
 <a id="download"></a>
 
-## 立即下载（v2.0.0）
+## 立即下载（v2.1.0）
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Windows x64 安装包</h3>
-      <p>适用：Windows 10 / 11（64 位）· 体积约 <strong>12.3 MB</strong></p>
+      <p>适用：Windows 10 / 11（64 位）· 体积约 <strong>12.4 MB</strong></p>
       <p>
-        <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.0.0/LCQCAD-2.0.0-Windows-x64-Setup.exe">
-          <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-LCQCAD--2.0.0--Windows--x64--Setup.exe-0078D6?style=for-the-badge" alt="下载 Windows x64 安装包" />
+        <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.1.0/LCQCAD-2.1.0-Windows-x64-Setup.exe">
+          <img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-LCQCAD--2.1.0--Windows--x64--Setup.exe-0078D6?style=for-the-badge" alt="下载 Windows x64 安装包" />
         </a>
       </p>
       <ul>
         <li>双击运行安装器，支持原地覆盖升级与一键关联 <code>.dwg</code> / <code>.dxf</code>。</li>
-        <li>默认使用 <strong>Direct3D 11</strong> 硬件加速（4× MSAA + sRGB），也可用 <code>--gpu d3d12</code> 指定 D3D12，老旧核显/无显卡环境可用 <code>--gpu warp</code> 软件回退。</li>
+        <li>默认使用 <strong>Direct3D 11</strong> 硬件加速（4× MSAA + sRGB + GPU 块实例化与静态宽线流），也可用 <code>--gpu d3d12</code> 指定 D3D12，老旧核显/无显卡环境可用 <code>--gpu warp</code> 软件回退。</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>macOS Apple Silicon 安装包</h3>
       <p>适用：macOS 14+（M1 / M2 / M3 / M4）· 体积约 <strong>19 MB</strong></p>
       <p>
-        <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.0.0/LCQCAD-2.0.0-macOS-arm64.pkg">
-          <img src="https://img.shields.io/badge/%E6%8E%A8%E8%8D%90%E4%B8%8B%E8%BD%BD-LCQCAD--2.0.0--macOS--arm64.pkg-24292F?style=for-the-badge" alt="下载 macOS Apple Silicon .pkg 安装包" />
+        <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.1.0/LCQCAD-2.1.0-macOS-arm64.pkg">
+          <img src="https://img.shields.io/badge/%E6%8E%A8%E8%8D%90%E4%B8%8B%E8%BD%BD-LCQCAD--2.1.0--macOS--arm64.pkg-24292F?style=for-the-badge" alt="下载 macOS Apple Silicon .pkg 安装包" />
         </a>
       </p>
       <ul>
         <li><strong>推荐 <code>.pkg</code> 安装包</strong>：双击即可原地覆盖更新 <code>/Applications/LCQCAD.app</code>，自动退出旧版并清理重复分身；首次打开若提示未公证，右键 <code>.pkg</code> → 点「打开」放行即可。</li>
-        <li>另提供便携压缩包：<a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.0.0/LCQCAD-2.0.0-macOS-arm64.zip"><code>LCQCAD-2.0.0-macOS-arm64.zip</code></a>（解压拖入「应用程序」）。</li>
+        <li>另提供便携压缩包：<a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.1.0/LCQCAD-2.1.0-macOS-arm64.zip"><code>LCQCAD-2.1.0-macOS-arm64.zip</code></a>（解压拖入「应用程序」）。</li>
       </ul>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v2.0.0">v2.0.0 Release 发布页</a> ·
-  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.0.0/SHA256SUMS.txt">SHA256SUMS.txt 校验文件</a> ·
-  <a href="docs/release-notes/v2.0.0.md">2.0.0 完整更新说明</a> ·
+  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/tag/v2.1.0">v2.1.0 Release 发布页</a> ·
+  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/download/v2.1.0/SHA256SUMS.txt">SHA256SUMS.txt 校验文件</a> ·
+  <a href="docs/release-notes/v2.1.0.md">2.1.0 完整更新说明</a> ·
   <a href="docs/AI-MCP-AND-BIM-INTERFACE.md">AI MCP &amp; BIM 接口文档</a> ·
   <a href="docs/release-notes/v1.3.0-guide.md">15 章完整图文使用手册</a>
 </p>
@@ -275,7 +279,7 @@ v2.0.0 是面向**极致流畅度、双平台原生美学、标准化升级体�
 <details>
 <summary><strong>展开查看：兼容性说明与已知范围</strong></summary>
 
-- **既有标注兼容**：历史版本保存的 `.mcnotes` 独立标注文件可直接用 v2.0.0 打开，默认算量模式继续保持原 DWG 只读。
+- **既有标注兼容**：历史版本保存的 `.mcnotes` 独立标注文件可直接用 v2.1.0 打开，默认算量模式继续保持原 DWG 只读。
 - **天正对象支持范围**：天正专有对象按已实现的对象类型与数据版本逐项支持，未识别对象会在转换或诊断报告中标出；重要结算或工程复核建议与原 CAD / 天正软件交叉对照，或请出图方同步提供转普通图元副本。
 - **图纸对比范围**：以已解析的可见二维几何与文字为主；对比前可查看底部「覆盖范围」确认两侧可比较图元数，遇到空布局时请切换至有内容的布局。
 - **AI MCP 与 BIM 预留接口范围**：本软件提供底层本机 MCP 文件队列协议、无头 CLI 直读与 `minicad-bim-hints-1` 参数化语义规范，可由任意遵循协议的外部 stdio MCP 包装器或 BIM 建模工具接入；软件本身不内置第三方云端大模型或特定 BIM 平台的专有插件。
@@ -284,10 +288,11 @@ v2.0.0 是面向**极致流畅度、双平台原生美学、标准化升级体�
 </details>
 
 <details>
-<summary><strong>展开查看：完整版本演进归档（0.8.5 → 2.0.0）</strong></summary>
+<summary><strong>展开查看：完整版本演进归档（0.8.5 → 2.1.0）</strong></summary>
 
 | 版本 | 主要更新 | 发布说明 |
 | :--- | :--- | :--- |
+| **2.1.0** | 大型总平/景观/管综图内存直降 9.6×~32×、开图提速 2×~3×、GPU 硬件块实例化 + 24 级 LOD、静态 GPU 像素宽线流、复杂线型防爆与视口按需展开、隔离内存堆即时归还 OS 与 macOS Metal TBDR 分片防爆（双端满帧 108~120 FPS） | [v2.1.0.md](docs/release-notes/v2.1.0.md) |
 | **2.0.0** | Metal 4× MSAA 渲染提速 6.5×~17.5× 全面反超 1.3.0、Win/Mac 视觉美学与圆角隔离、双工作区顶栏、macOS 多窗口拖动重构与标准 `.pkg` 覆盖安装包、AI MCP 与 BIM 预留接口文档 | [v2.0.0.md](docs/release-notes/v2.0.0.md) |
 | **1.4.0** | 纯黑 `#000000` + 4× MSAA + sRGB 高清画质双端升级、原生多窗口拖拽拆分合并、32 视口切布局提速 14×、渐变总图内存降 99.5%、350 张真图显示体检修复与 7 项 CAD 显示架构能力补齐 | [v1.4.0.md](docs/release-notes/v1.4.0.md) |
 | **1.3.0** | macOS 离电低功耗按需渲染重构、巨型嵌套图块/多视口缩放极致提速、全图文字查找红旗标示、双模式右键菜单与天正墙体兼容增强 | [v1.3.0.md](docs/release-notes/v1.3.0.md) |
