@@ -20,7 +20,8 @@
 </p>
 
 <p>
-  <a href="#download"><strong>立即下载</strong></a> ·
+  <a href="https://github.com/449556701he-tech/KuimaliaoCAD/releases/latest"><strong>更新与下载</strong></a> ·
+  <a href="#download">安装说明</a> ·
   <a href="#whats-new">2.2.0 新特性</a> ·
   <a href="#version-history">版本迭代史</a> ·
   <a href="#font-compliance">字体合规说明</a> ·
@@ -50,7 +51,13 @@
 
 <a id="download"></a>
 
-## 立即下载（v2.2.0 · 双端最新正式版）
+## 更新下载与安装
+
+**[下载最新正式版](https://github.com/449556701he-tech/KuimaliaoCAD/releases/latest)** · [全部版本与校验文件](https://github.com/449556701he-tech/KuimaliaoCAD/releases) · [版权声明](https://github.com/449556701he-tech/KuimaliaoCAD#copyright-and-license)
+
+请按系统和处理器选择安装包。下列链接固定指向 v2.2.0，内部测试版用户请先核对版本号，避免覆盖较新的版本。
+
+### v2.2.0 安装包
 
 <table>
   <tr>
@@ -160,6 +167,8 @@
 <a id="copyright-and-license"></a>
 
 ## 版权声明与引擎来源
+
+[LCQCAD 官方仓库](https://github.com/449556701he-tech/KuimaliaoCAD) · [更新与下载](https://github.com/449556701he-tech/KuimaliaoCAD/releases/latest) · [第三方许可](THIRD_PARTY_NOTICES.md)
 
 亏麻了CAD（LCQCAD）是一款独立开发和维护的 CAD 引擎。我们以 [MiniCAD](https://github.com/CHMOSE023/MiniCAD) 源码为基础，持续重构核心模块，并独立管理版本、测试与发布。
 
