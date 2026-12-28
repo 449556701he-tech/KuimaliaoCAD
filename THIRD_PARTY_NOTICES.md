@@ -1,5 +1,11 @@
 # 第三方声明
 
+LCQCAD [版权声明](https://github.com/449556701he-tech/KuimaliaoCAD#copyright-and-license) · [更新下载](https://github.com/449556701he-tech/KuimaliaoCAD/releases/latest)
+
+## MiniCAD
+
+LCQCAD 在 [MiniCAD](https://github.com/CHMOSE023/MiniCAD) 源码基础上持续重构，由 HJX 工程数字化团队独立维护。MiniCAD © 2026 CHMOSE023，完整 MIT 许可见随附的 [LICENSE](LICENSE)。LCQCAD 的版权声明仅涉及团队的原创部分，保留上游和各第三方原有权利。
+
 ## ACadSharp
 
 MiniDWG（`src/Serialization/` 下的 `Codec/`、`Database/`、`Dwg/`、`Dxf/`）的 DWG/DXF 读写实现移植自 [ACadSharp](https://github.com/DomCR/ACadSharp)（C#），
